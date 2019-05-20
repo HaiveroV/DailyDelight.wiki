@@ -3,7 +3,11 @@
 
 ***
 
-### * _This is an Angular project created during the spring trimester at Plovdiv University 'Paisii Hilendarski'_.
+### * _In this Wiki I cover couple of main topics, such as :
+   1. This Home page where you can find basic info.
+   2. [App Introduction ](https://github.com/HaiveroV/DailyDelight/wiki/App-Introduction)
+   3. Step by step [tutorial](https://github.com/HaiveroV/DailyDelight/wiki/How-To-Run-This-Project) how to run your project.
+_.
 
 ***
 
