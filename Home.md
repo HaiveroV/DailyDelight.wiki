@@ -3,16 +3,15 @@
 
 ***
 
-###_ In this Wiki I cover couple of main topics, such as :_
-   _1. This Home page where you can find basic info._
-   _2. [App Introduction ](https://github.com/HaiveroV/DailyDelight/wiki/App-Introduction)_
-   _3. Step by step [tutorial](https://github.com/HaiveroV/DailyDelight/wiki/How-To-Run-This-Project) how to run your project._
+### In this Wiki I cover couple of main topics, such as :
+   1. This Home page where you can find basic info.
+   2. [App Introduction ](https://github.com/HaiveroV/DailyDelight/wiki/App-Introduction)
+   3. Step by step [tutorial](https://github.com/HaiveroV/DailyDelight/wiki/How-To-Run-This-Project) how to run your project.
 
 ***
 
+# **ENJOY !!!**
+
 ### * _For basic introduction to Angular You can follow this [link](https://angular.io/tutorial)_. To start developing your SPA's right away.
 
-
-
-
-
+***
