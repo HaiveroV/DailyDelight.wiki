@@ -1,2 +1,2 @@
 # * _This is an Angular project created during the spring trimester at Plovdiv University 'Paisii Hilendarski'_.
-#       It is based somewhat on one of the best things in the world - eating ! So i decided to 
+#       It is build on Angular 7, with the idea of cooking in mind.
