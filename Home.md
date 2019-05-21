@@ -4,9 +4,8 @@
 ***
 
 ### In this Wiki I cover couple of main topics, such as :
-   1. Basic navigation of the wiki, which is below .
-   2. [App Introduction ](https://github.com/HaiveroV/DailyDelight/wiki/App-Introduction)
-   3. Step by step [tutorial](https://github.com/HaiveroV/DailyDelight/wiki/How-To-Run-This-Project) how to run your project.
+   1. [App Introduction ](https://github.com/HaiveroV/DailyDelight/wiki/App-Introduction)
+   2. Step by step [tutorial](https://github.com/HaiveroV/DailyDelight/wiki/How-To-Run-This-Project) how to run your project.
 
 ***
 
