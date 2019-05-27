@@ -1,0 +1,1 @@
+`ng build --prod --base-href "https://daily-delight.azurewebsites.net/home"`
